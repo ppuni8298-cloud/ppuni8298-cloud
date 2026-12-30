@@ -25,7 +25,7 @@
 
 ## 💫 About Me
 
-- 🎓 **B.E. Computer Science & Engineering**,STUDENT
+- 🎓 **B.E. Computer Science & Engineering**, Sapthagiri NPS University, Bengaluru (`2024–2028`, **CGPA 9.46**)
 - 💻 **Focus:** Full-Stack Development, AI/ML, Cloud Computing, DevOps & MLOps
 - 🧩 **Problem Solving:** **280+ LeetCode** problems solved
 - 🏆 **Winner:** Software Project Expo, Sapthagiri NPS University (`2024–25`)
@@ -36,17 +36,92 @@
 
 ## 🚀 Featured Projects
 
-| Project | Stack | Links |
-| :--- | :--- | :--- |
-| **Genomics Anomaly Detection** | Next.js, TypeScript, Three.js, FastAPI, PySpark, Scikit-learn | [Live](https://genomics-anomaly-detection.vercel.app) · [Code](https://github.com/ppuni8298-cloud/Genomics-Anomaly-Detection) |
-| **AgroCloud AI** | Cloud-native AgriTech platform in 12 Indian languages | [Code](https://github.com/ppuni8298-cloud/AGRICULTURE-CLOUD-CCT) |
-| **Q-SHIELD** | Python, FastAPI, Zero-Trust & Post-Quantum Key Rotation | [Code](https://github.com/ppuni8298-cloud/Q-SHIELD) |
-| **BloodLink** | JavaScript, Real-time Blood Donation & Triage Network | [Live](https://bloodlink-network-ppuni8298-9673s-projects.vercel.app) · [Code](https://github.com/ppuni8298-cloud/BLOOD-DONOR) |
-| **JOBSHIELD** | React, TypeScript, Three.js, Playwright E2E QA | [Live](https://software-jobshield-testing-st.vercel.app) · [Code](https://github.com/ppuni8298-cloud/software-JOBSHIELD-testing-ST-) |
-| **INNOVEDGE Assessor** | TypeScript, TanStack Start, Supabase, Gemini API | [Code](https://github.com/ppuni8298-cloud/saptha-hacks-dashboard) |
-| **PKM PPT.AI** | Next.js 15, OpenAI, Firebase Auth, PostgreSQL | [Code](https://github.com/ppuni8298-cloud/PPT.AI) |
-| **Career Crack** | Next.js, TypeScript | [Code](https://github.com/ppuni8298-cloud/Career-Crack) |
-| **Agri AI** | AI-powered agriculture web app | [Live](https://agriculture-ai-ruby.vercel.app/) · [Code](https://github.com/ppuni8298-cloud/Agri-AI-Project) |
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://genomics-anomaly-detection.vercel.app">
+        <img src="./assets/showcase-genomics.png" alt="Genomics Anomaly Detection" width="100%" />
+      </a>
+      <h3>🧬 Genomics Anomaly Detection — Rank 01</h3>
+      <p><strong>Distributed DNA Sequence &amp; Anomaly Platform</strong></p>
+      <p align="left">Full-stack genomics analysis engine featuring distributed PySpark feature processing, Isolation Forest anomaly scoring, multi-tenant access controls, and 3D DNA visualization.</p>
+      <p><code>Next.js</code> · <code>TypeScript</code> · <code>Three.js</code> · <code>FastAPI</code> · <code>PySpark</code></p>
+      <a href="https://genomics-anomaly-detection.vercel.app"><img src="https://img.shields.io/badge/LAUNCH_LIVE-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Live" /></a>
+      <a href="https://github.com/ppuni8298-cloud/Genomics-Anomaly-Detection"><img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://software-jobshield-testing-st.vercel.app">
+        <img src="./assets/showcase-jobshield.jpg" alt="JOBSHIELD" width="100%" />
+      </a>
+      <h3>🛡️ JOBSHIELD — Rank 02</h3>
+      <p><strong>3D Career Intelligence &amp; QA Automation Platform</strong></p>
+      <p align="left">Interactive 3D job portal paired with a Playwright cross-browser automation framework, Page Object Model architecture, defect tracking, and a live QA Command Center.</p>
+      <p><code>React</code> · <code>TypeScript</code> · <code>Three.js</code> · <code>Playwright</code> · <code>Vite</code></p>
+      <a href="https://software-jobshield-testing-st.vercel.app"><img src="https://img.shields.io/badge/LAUNCH_LIVE-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Live" /></a>
+      <a href="https://github.com/ppuni8298-cloud/software-JOBSHIELD-testing-ST-"><img src="https://img.shields.io/badge/SOURCE_CODE-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://bloodlink-network-ppuni8298-9673s-projects.vercel.app">
+        <img src="./assets/showcase-bloodlink.jpg" alt="BloodLink" width="100%" />
+      </a>
+      <h3>🩸 BloodLink — Rank 03</h3>
+      <p><strong>Intelligent Blood Donation &amp; Emergency Network</strong></p>
+      <p align="left">Healthcare platform aligned with UN SDG 3 for voluntary blood donation, real-time hospital stock transparency, clinical compatibility matching, and emergency triage.</p>
+      <p><code>JavaScript</code> · <code>React</code> · <code>Real-Time</code> · <code>Vercel</code></p>
+      <a href="https://bloodlink-network-ppuni8298-9673s-projects.vercel.app"><img src="https://img.shields.io/badge/LAUNCH_LIVE-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Live" /></a>
+      <a href="https://github.com/ppuni8298-cloud/BLOOD-DONOR"><img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://agriculture-ai-ruby.vercel.app/">
+        <img src="./assets/showcase-agri.jpg" alt="Agri AI" width="100%" />
+      </a>
+      <h3>🌱 Agri AI — Rank 04</h3>
+      <p><strong>AI-Powered Smart Agriculture Platform</strong></p>
+      <p align="left">Deployed AI agriculture web application delivering intelligent crop insights, accessible farming guidance, and modern responsive user workflows for growers.</p>
+      <p><code>TypeScript</code> · <code>React</code> · <code>AI/ML</code> · <code>Vercel</code></p>
+      <a href="https://agriculture-ai-ruby.vercel.app/"><img src="https://img.shields.io/badge/LAUNCH_LIVE-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Live" /></a>
+      <a href="https://github.com/ppuni8298-cloud/Agri-AI-Project"><img src="https://img.shields.io/badge/SOURCE_CODE-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ppuni8298-cloud/Q-SHIELD">
+        <img src="./assets/showcase-qshield.jpg" alt="Q-SHIELD" width="100%" />
+      </a>
+      <h3>🔐 Q-SHIELD — Rank 05</h3>
+      <p><strong>Quantum-Ready Zero-Trust Control Plane</strong></p>
+      <p align="left">Yugaantar DevForge Track 4 prototype for distributed identity, device key rotation, replay-protected messaging, consistent revocation, and tamper-evident audit logs.</p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>Zero-Trust</code> · <code>PQC</code></p>
+      <a href="https://github.com/ppuni8298-cloud/Q-SHIELD"><img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ppuni8298-cloud/saptha-hacks-dashboard">
+        <img src="./assets/showcase-innovedge.jpg" alt="INNOVEDGE Assessor" width="100%" />
+      </a>
+      <h3>💡 INNOVEDGE Assessor — Rank 06</h3>
+      <p><strong>AI-Powered Hackathon Evaluation Engine</strong></p>
+      <p align="left">Automated team qualification &amp; rubric scoring platform powered by Gemini AI, featuring Jaccard plagiarism detection, PDF scorecards, and live event leaderboards.</p>
+      <p><code>TypeScript</code> · <code>TanStack</code> · <code>Supabase</code> · <code>Gemini AI</code></p>
+      <a href="https://github.com/ppuni8298-cloud/saptha-hacks-dashboard"><img src="https://img.shields.io/badge/SOURCE_CODE-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>📂 More Notable Repositories</strong></summary>
+<br />
+
+| Repository | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **AgroCloud AI** | Enterprise cloud-native AgriTech platform in 12 Indian languages with IoT & satellite insights | `TypeScript` · `Cloud` · `AI` | [Code](https://github.com/ppuni8298-cloud/AGRICULTURE-CLOUD-CCT) |
+| **PKM PPT.AI** | AI SaaS presentation generator with live preview, themes, PPTX export & PostgreSQL | `Next.js 15` · `OpenAI` · `Firebase` | [Code](https://github.com/ppuni8298-cloud/PPT.AI) |
+| **Career Crack** | Next.js career preparation & developer growth platform | `Next.js` · `TypeScript` | [Code](https://github.com/ppuni8298-cloud/Career-Crack) |
+| **Asset Manager** | Asset management, financial planning & portfolio tracking system | `Web` · `Analytics` | [Live](https://asset-manager-1607.vercel.app) · [Code](https://github.com/ppuni8298-cloud/asset_manager_1607) |
+| **Dijkstra GPS Navigator** | Interactive shortest-path GPS route visualization powered by Dijkstra's algorithm | `HTML` · `DSA` · `Graphs` | [Code](https://github.com/ppuni8298-cloud/Dijkstra-gps-Navigator-main) |
+
+</details>
 
 ---
 
