@@ -139,12 +139,54 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics & Graphs
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=ppuni8298-cloud&theme=vue&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <br />
-  <img src="https://streak-stats.demolab.com/?user=ppuni8298-cloud&theme=vue&hide_border=false" alt="GitHub Streak" />
-  <br />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ppuni8298-cloud&theme=vue&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ppuni8298-cloud&theme=tokyonight" alt="GitHub Contribution Graph & Profile Details" width="100%" />
+  <br /><br />
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ppuni8298-cloud&theme=tokyonight" alt="Repos per Language Donut Chart" width="100%" />
+      </td>
+      <td width="50%" align="center">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ppuni8298-cloud&theme=tokyonight&utcOffset=5.5" alt="Most Productive Time Bar Chart (IST)" width="100%" />
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ppuni8298-cloud&theme=tokyonight" alt="Most Commit Language Donut Chart" width="100%" />
+      </td>
+      <td width="50%" align="center">
+        <img src="https://github-readme-stats.shion.dev/api?username=ppuni8298-cloud&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Overall Stats" width="100%" />
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://streak-stats.demolab.com/?user=ppuni8298-cloud&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" width="100%" />
+      </td>
+      <td width="50%" align="center">
+        <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ppuni8298-cloud&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages Bar Chart" width="100%" />
+      </td>
+    </tr>
+  </table>
 </div>
+
+### 📈 Repository Language Breakdown (25 Public Repos)
+
+```mermaid
+pie showData title Public Repositories by Primary Language
+    "TypeScript" : 11
+    "Python" : 6
+    "Other / Docs" : 5
+    "JavaScript" : 2
+    "HTML" : 1
+```
+
+```mermaid
+xychart-beta
+    title "Repositories per Language (ppuni8298-cloud)"
+    x-axis ["TypeScript", "Python", "Other", "JavaScript", "HTML"]
+    y-axis "Repos" 0 --> 12
+    bar [11, 6, 5, 2, 1]
+```
