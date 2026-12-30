@@ -25,7 +25,7 @@
 
 ## 💫 About Me
 
-- 🎓 **B.E. Computer Science & Engineering**, Sapthagiri NPS University, Bengaluru (`2024–2028`, **CGPA 9.46**)
+- 🎓 **B.E. Computer Science & Engineering**,STUDENT
 - 💻 **Focus:** Full-Stack Development, AI/ML, Cloud Computing, DevOps & MLOps
 - 🧩 **Problem Solving:** **280+ LeetCode** problems solved
 - 🏆 **Winner:** Software Project Expo, Sapthagiri NPS University (`2024–25`)
