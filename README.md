@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./public/github-banner.jpg" alt="Punith Kumar M — Full Stack Developer | Innovator | Tech Enthusiast" width="100%" />
+  <img src="./github-banner.jpg" alt="Punith Kumar M — Full Stack Developer | Innovator | Tech Enthusiast" width="100%" />
 
   <h1>Hi there, I'm Punith Kumar M 👋</h1>
   <p><strong>Computer Science &amp; Engineering Student · Full-Stack Developer · AI/ML &amp; Cloud Enthusiast</strong></p>
